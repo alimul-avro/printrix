@@ -116,7 +116,6 @@ export function renderPage(cfg: SiteConfig, p: PageInput, footer: string): strin
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.description)}">
-<meta name="google-site-verification" content="N7VmVLHfwZoTqvNGZ6bnftA8G7-6awojKQahcxHjrnQ">
 ${p.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">\n<meta name="robots" content="max-image-preview:large">`}
 <meta property="og:site_name" content="PRINTRIX">
 <meta property="og:type" content="${p.ogType ?? "website"}">
