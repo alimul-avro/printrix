@@ -1,0 +1,14 @@
+node_modules/
+client/dist/
+site-dist/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+tools/cloudflared*
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db
+.venv/
+__pycache__/

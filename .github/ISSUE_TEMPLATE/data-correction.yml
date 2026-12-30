@@ -1,0 +1,23 @@
+name: Wrong spec, price or link
+description: Something about a printer is not right
+title: "Correction: "
+body:
+  - type: input
+    id: printer
+    attributes:
+      label: Printer
+      placeholder: Bambu Lab P1S
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the maker's page or another source
+    validations:
+      required: true

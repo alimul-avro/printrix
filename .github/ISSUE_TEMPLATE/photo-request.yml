@@ -1,0 +1,24 @@
+name: Photo change or removal
+description: You own a photo shown on the site, or a photo shows the wrong printer
+title: "Photo: "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page where the photo appears
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - Remove a photo that I own
+        - Change the credit
+        - The photo shows the wrong printer
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details

@@ -1,0 +1,792 @@
+{
+ "anycubic-kobra-3-max-v2": {
+  "file": "anycubic-kobra-3-max-v2.jpg",
+  "page": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+  "bytes": 53965
+ },
+ "anycubic-kobra-4": {
+  "file": "anycubic-kobra-4.jpg",
+  "page": "not recorded",
+  "bytes": 42149
+ },
+ "anycubic-kobra-s1": {
+  "file": "anycubic-kobra-s1.jpg",
+  "page": "not recorded",
+  "bytes": 48224
+ },
+ "anycubic-kobra-s1-max": {
+  "file": "anycubic-kobra-s1-max.jpg",
+  "page": "not recorded",
+  "bytes": 42447
+ },
+ "anycubic-kobra-x": {
+  "file": "anycubic-kobra-x.jpg",
+  "page": "not recorded",
+  "bytes": 42526
+ },
+ "bambu-a1": {
+  "file": "bambu-a1.jpg",
+  "page": "not recorded",
+  "bytes": 37891
+ },
+ "bambu-a1-mini": {
+  "file": "bambu-a1-mini.jpg",
+  "page": "not recorded",
+  "bytes": 28781
+ },
+ "bambu-a2l": {
+  "file": "bambu-a2l.jpg",
+  "page": "not recorded",
+  "bytes": 29652
+ },
+ "bambu-h2c": {
+  "file": "bambu-h2c.jpg",
+  "page": "not recorded",
+  "bytes": 33604
+ },
+ "bambu-h2d": {
+  "file": "bambu-h2d.jpg",
+  "page": "not recorded",
+  "bytes": 30784
+ },
+ "bambu-h2s": {
+  "file": "bambu-h2s.jpg",
+  "page": "not recorded",
+  "bytes": 30653
+ },
+ "bambu-h3c": {
+  "file": "bambu-h3c.jpg",
+  "page": "not recorded",
+  "bytes": 36778
+ },
+ "bambu-p1s": {
+  "file": "bambu-p1s.jpg",
+  "page": "not recorded",
+  "bytes": 24540
+ },
+ "bambu-p2s": {
+  "file": "bambu-p2s.jpg",
+  "page": "not recorded",
+  "bytes": 29699
+ },
+ "bambu-p3c": {
+  "file": "bambu-p3c.jpg",
+  "page": "not recorded",
+  "bytes": 27846
+ },
+ "bambu-x2d": {
+  "file": "bambu-x2d.jpg",
+  "page": "not recorded",
+  "bytes": 29524
+ },
+ "creality-ender-3-v3-mega": {
+  "file": "creality-ender-3-v3-mega.jpg",
+  "page": "https://us.store.creality.com/products/ender-3-v3-mega-3d-printer",
+  "bytes": 34463
+ },
+ "creality-ender-3-v3-neo": {
+  "file": "creality-ender-3-v3-neo.jpg",
+  "page": "https://us.store.creality.com/products/ender-3-v3-neo-3d-printer",
+  "bytes": 54173
+ },
+ "creality-ender-3-v3-se": {
+  "file": "creality-ender-3-v3-se.jpg",
+  "page": "not recorded",
+  "bytes": 36349
+ },
+ "creality-ender-3-v4": {
+  "file": "creality-ender-3-v4.jpg",
+  "page": "not recorded",
+  "bytes": 40673
+ },
+ "creality-k1-max": {
+  "file": "creality-k1-max.jpg",
+  "page": "not recorded",
+  "bytes": 45768
+ },
+ "creality-k1c": {
+  "file": "creality-k1c.jpg",
+  "page": "not recorded",
+  "bytes": 43775
+ },
+ "creality-k2": {
+  "file": "creality-k2.jpg",
+  "page": "not recorded",
+  "bytes": 38767
+ },
+ "creality-k2-plus": {
+  "file": "creality-k2-plus.jpg",
+  "page": "not recorded",
+  "bytes": 53955
+ },
+ "creality-k2-pro": {
+  "file": "creality-k2-pro.jpg",
+  "page": "not recorded",
+  "bytes": 41152
+ },
+ "creality-k3": {
+  "file": "creality-k3.jpg",
+  "page": "not recorded",
+  "bytes": 41865
+ },
+ "creality-mbox": {
+  "file": "creality-mbox.jpg",
+  "page": "https://store.creality.com/products/creality-mbox-ai-3d-printer-for-kids",
+  "bytes": 37387
+ },
+ "creality-sparkx-i7": {
+  "file": "creality-sparkx-i7.jpg",
+  "page": "https://us.store.creality.com/products/sparkx-i7-3d-printer",
+  "bytes": 51832
+ },
+ "elegoo-centauri-2": {
+  "file": "elegoo-centauri-2.jpg",
+  "page": "not recorded",
+  "bytes": 59621
+ },
+ "elegoo-centauri-carbon-2": {
+  "file": "elegoo-centauri-carbon-2.jpg",
+  "page": "not recorded",
+  "bytes": 51880
+ },
+ "elegoo-neptune-4-max": {
+  "file": "elegoo-neptune-4-max.jpg",
+  "page": "not recorded",
+  "bytes": 60564
+ },
+ "elegoo-neptune-4-plus": {
+  "file": "elegoo-neptune-4-plus.jpg",
+  "page": "https://us.elegoo.com/products/neptune-4-plus-fdm-3d-printer",
+  "bytes": 57230
+ },
+ "elegoo-neptune-4-pro": {
+  "file": "elegoo-neptune-4-pro.jpg",
+  "page": "not recorded",
+  "bytes": 49263
+ },
+ "flashforge-ad5x": {
+  "file": "flashforge-ad5x.jpg",
+  "page": "not recorded",
+  "bytes": 60320
+ },
+ "flashforge-adventurer-5m": {
+  "file": "flashforge-adventurer-5m.jpg",
+  "page": "not recorded",
+  "bytes": 43798
+ },
+ "flashforge-adventurer-5m-pro": {
+  "file": "flashforge-adventurer-5m-pro.jpg",
+  "page": "https://www.flashforge.com/products/adventurer-5m-pro-3d-printer",
+  "bytes": 34518
+ },
+ "flashforge-creator-5": {
+  "file": "flashforge-creator-5.jpg",
+  "page": "not recorded",
+  "bytes": 55451
+ },
+ "flashforge-creator-5-pro": {
+  "file": "flashforge-creator-5-pro.jpg",
+  "page": "not recorded",
+  "bytes": 57146
+ },
+ "flsun-s1-pro": {
+  "file": "flsun-s1-pro.jpg",
+  "page": "https://us.store.flsun3d.com/products/flsun-s1-pro",
+  "bytes": 31625
+ },
+ "flsun-t1-max": {
+  "file": "flsun-t1-max.jpg",
+  "page": "https://us.store.flsun3d.com/products/flsun-t1-max-3d-printer",
+  "bytes": 39095
+ },
+ "flsun-t1-pro": {
+  "file": "flsun-t1-pro.jpg",
+  "page": "not recorded",
+  "bytes": 37919
+ },
+ "flsun-v400-max": {
+  "file": "flsun-v400-max.jpg",
+  "page": "https://us.store.flsun3d.com/products/flsun-v400-max-3d-printer-custom-built-edition",
+  "bytes": 30024
+ },
+ "longer-lk10": {
+  "file": "longer-lk10.jpg",
+  "page": "https://www.longer.net/products/lk10-fdm-3d-printer",
+  "bytes": 23780
+ },
+ "prusa-core-one-l-plus": {
+  "file": "prusa-core-one-l-plus.jpg",
+  "page": "not recorded",
+  "bytes": 72078
+ },
+ "prusa-mini-plus": {
+  "file": "prusa-mini-plus.jpg",
+  "page": "not recorded",
+  "bytes": 77379
+ },
+ "prusa-mk4s": {
+  "file": "prusa-mk4s.jpg",
+  "page": "not recorded",
+  "bytes": 75650
+ },
+ "prusa-pro-ht90": {
+  "file": "prusa-pro-ht90.jpg",
+  "page": "https://www.prusa3d.com/product/prusa-pro-ht90",
+  "bytes": 54965
+ },
+ "qidi-makebuddy-smart5": {
+  "file": "qidi-makebuddy-smart5.jpg",
+  "page": "not recorded",
+  "bytes": 52465
+ },
+ "qidi-max4": {
+  "file": "qidi-max4.jpg",
+  "page": "not recorded",
+  "bytes": 44686
+ },
+ "qidi-plus4": {
+  "file": "qidi-plus4.jpg",
+  "page": "not recorded",
+  "bytes": 41204
+ },
+ "qidi-plus5": {
+  "file": "qidi-plus5.jpg",
+  "page": "not recorded",
+  "bytes": 39483
+ },
+ "qidi-q2": {
+  "file": "qidi-q2.jpg",
+  "page": "not recorded",
+  "bytes": 41639
+ },
+ "qidi-q2c": {
+  "file": "qidi-q2c.jpg",
+  "page": "https://qidi3d.com/products/q2c",
+  "bytes": 33391
+ },
+ "qidi-q3d": {
+  "file": "qidi-q3d.jpg",
+  "page": "not recorded",
+  "bytes": 44273
+ },
+ "raise3d-e2": {
+  "file": "raise3d-e2.jpg",
+  "page": "not recorded",
+  "bytes": 41530
+ },
+ "ratrig-v-core-4-1": {
+  "file": "ratrig-v-core-4-1.jpg",
+  "page": "not recorded",
+  "bytes": 57679
+ },
+ "snapmaker-artisan": {
+  "file": "snapmaker-artisan.jpg",
+  "page": "https://us.snapmaker.com/products/snapmaker-artisan-3-in-1-3d-printer",
+  "bytes": 51531
+ },
+ "snapmaker-u1": {
+  "file": "snapmaker-u1.jpg",
+  "page": "not recorded",
+  "bytes": 41773
+ },
+ "sovol-m1d": {
+  "file": "sovol-m1d.jpg",
+  "page": "not recorded",
+  "bytes": 65199
+ },
+ "sovol-sv08": {
+  "file": "sovol-sv08.jpg",
+  "page": "not recorded",
+  "bytes": 81408
+ },
+ "sovol-sv08-max": {
+  "file": "sovol-sv08-max.jpg",
+  "page": "not recorded",
+  "bytes": 51914
+ },
+ "ultimaker-method-xl": {
+  "file": "ultimaker-method-xl.jpg",
+  "page": "https://ultimaker.com/3d-printers/method-series/ultimaker-method-xl",
+  "bytes": 54835
+ },
+ "ultimaker-s8": {
+  "file": "ultimaker-s8.jpg",
+  "page": "not recorded",
+  "bytes": 44072
+ },
+ "voron-0-2": {
+  "file": "voron-0-2.jpg",
+  "page": "https://store.ldomotion.com/products/voron-0-2-s1",
+  "bytes": 54914
+ },
+ "voron-2-4": {
+  "file": "voron-2-4.jpg",
+  "page": "https://store.ldomotion.com/products/voron-2-4-s1-diy-3d-printer-kit",
+  "bytes": 73674
+ },
+ "voron-trident": {
+  "file": "voron-trident.jpg",
+  "page": "https://store.ldomotion.com/products/voron-trident-s1-diy-3d-printer-kit",
+  "bytes": 67166
+ },
+ "anycubic-kobra-3-v2": {
+  "file": "anycubic-kobra-3-v2.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0245/5519/2380/files/K3MV2.jpg?v=1793958111&width=900",
+  "fetchedAt": "2026-12-28T04:35:28.008Z"
+ },
+ "anycubic-photon-mono-m5s-pro": {
+  "file": "anycubic-photon-mono-m5s-pro.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0245/5519/2380/files/2_54f1f6a9-7215-449a-ad02-941ad3800bf7.jpg?v=1759111007&width=900",
+  "fetchedAt": "2026-12-28T04:35:28.413Z"
+ },
+ "anycubic-photon-mono-m7": {
+  "file": "anycubic-photon-mono-m7.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0245/5519/2380/files/PhotonMonoM7_8.jpg?v=1760525699&width=900",
+  "fetchedAt": "2026-12-28T04:35:29.010Z"
+ },
+ "anycubic-photon-mono-m7-max": {
+  "file": "anycubic-photon-mono-m7-max.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0245/5519/2380/files/M7M_3max_4e1424ef-5955-4260-aadf-c526efc1e978.jpg?v=1773313292&width=900",
+  "fetchedAt": "2026-12-28T04:35:29.018Z"
+ },
+ "anycubic-photon-mono-m7-pro": {
+  "file": "anycubic-photon-mono-m7-pro.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0245/5519/2380/files/PhotonMonoM7Pro_4.jpg?v=1761208755&width=900",
+  "fetchedAt": "2026-12-28T04:35:29.075Z"
+ },
+ "elegoo-centauri-carbon": {
+  "file": "elegoo-centauri-carbon.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0684/4792/8423/files/CC2-_-260811.jpg?v=1787637269&width=900",
+  "fetchedAt": "2026-12-28T04:35:34.035Z"
+ },
+ "elegoo-jupiter-se": {
+  "file": "elegoo-jupiter-se.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0684/4792/8423/files/JPT2-_02.jpg?v=1787637106&width=900",
+  "fetchedAt": "2026-12-28T04:35:34.151Z"
+ },
+ "creality-k1": {
+  "file": "creality-k1.jpg",
+  "source": "og-image: https://cdn.shopify.com/s/files/1/0893/0603/8637/files/K1-_02-2_b16f885a-40a3-4706-abef-0c2fca9e3f6d.png?v=1762200489&width=900",
+  "fetchedAt": "2026-12-28T04:35:34.591Z"
+ },
+ "elegoo-mars-4-ultra": {
+  "file": "elegoo-mars-4-ultra.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0684/4792/8423/files/elegoo-mars-4-ultra-3d-printer-2.jpg?v=1787632437&width=900",
+  "fetchedAt": "2026-12-28T04:35:34.677Z"
+ },
+ "elegoo-neptune-4": {
+  "file": "elegoo-neptune-4.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0684/4792/8423/files/Neptune-4-Max-1_1.jpg?v=1787637344&width=900",
+  "fetchedAt": "2026-12-28T04:35:35.143Z"
+ },
+ "elegoo-mars-5-ultra": {
+  "file": "elegoo-mars-5-ultra.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0684/4792/8423/files/f91c887f39b07095c6453b328b4b84cd.jpg?v=1787635338&width=900",
+  "fetchedAt": "2026-12-28T04:35:35.320Z"
+ },
+ "elegoo-saturn-3-ultra": {
+  "file": "elegoo-saturn-3-ultra.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0684/4792/8423/files/S3U-all3dp-award-logo.jpg?v=1787635184&width=900",
+  "fetchedAt": "2026-12-28T04:35:35.443Z"
+ },
+ "elegoo-saturn-4-ultra-16k": {
+  "file": "elegoo-saturn-4-ultra-16k.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0684/4792/8423/files/S4U16K-_01_b0176288-f27d-4f4c-b922-84e67b87acae.jpg?v=1792635383&width=900",
+  "fetchedAt": "2026-12-28T04:35:35.513Z"
+ },
+ "heygears-reflex-rs": {
+  "file": "heygears-reflex-rs.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0724/0817/0715/files/RS-3D-PRINTER_a072d4c0-76cb-420b-952d-6c6de224ce89.webp?v=1775202545&width=900",
+  "fetchedAt": "2026-12-28T04:35:36.702Z"
+ },
+ "markforged-mark-two": {
+  "file": "markforged-mark-two.jpg",
+  "source": "og-image: https://web-objects.markforged.com/craft/3d_printers_detail/mark-two/_1200x630_crop_center-center_82_none/mark-two_seo-og-social_16-9.jpg?mtime=1777014957",
+  "fetchedAt": "2026-12-28T04:35:38.774Z"
+ },
+ "phrozen-sonic-mega-8k-s": {
+  "file": "phrozen-sonic-mega-8k-s.jpg",
+  "source": "og-image: https://phrozen3d.com/uploads/Landing-page/Printer_Sonic_Mega_8K_S/Sonic-Mega-8K-S-OG-1200x630.png",
+  "fetchedAt": "2026-12-28T04:35:40.787Z"
+ },
+ "modix-big-60-v4": {
+  "file": "modix-big-60-v4.jpg",
+  "source": "og-image: https://www.modix3d.com/wp-content/uploads/2022/11/Printer-Big60-V4.jpg",
+  "fetchedAt": "2026-12-28T04:35:41.140Z"
+ },
+ "qidi-x-plus-3": {
+  "file": "qidi-x-plus-3.jpg",
+  "source": "official: https://cdn.shopify.com/s/files/1/0652/1792/1242/files/PLUS3_z1.jpg",
+  "fetchedAt": "2026-12-28T04:46:56.291Z"
+ },
+ "qidi-x-smart-3": {
+  "file": "qidi-x-smart-3.jpg",
+  "source": "official: https://cdn.shopify.com/s/files/1/0652/1792/1242/files/SMART3_1.png",
+  "fetchedAt": "2026-12-28T04:46:56.836Z"
+ },
+ "qidi-x-max-3": {
+  "file": "qidi-x-max-3.jpg",
+  "source": "official: https://qidi3d.com/cdn/shop/files/X-MAX-3_c7e7fbb1-ed66-4b28-aa3e-d355b6c690e1.png",
+  "fetchedAt": "2026-12-28T04:46:55.793Z"
+ },
+ "sovol-sv07-plus": {
+  "file": "sovol-sv07-plus.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/sovol/sv07_plus/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:42:14.966Z"
+ },
+ "sovol-sv07": {
+  "file": "sovol-sv07.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/sovol/sv07/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:41:06.165Z"
+ },
+ "sovol-sv06-plus-ace": {
+  "file": "sovol-sv06-plus-ace.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/sovol/sv06_plus_ace/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:42:14.604Z"
+ },
+ "sovol-sv06": {
+  "file": "sovol-sv06.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/sovol/sv06/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:41:04.481Z"
+ },
+ "ratrig-v-minion": {
+  "file": "ratrig-v-minion.jpg",
+  "source": "official: https://files.ratrig.com/wiki_assets/products/v-minion/1.png",
+  "fetchedAt": "2026-12-28T04:47:01.201Z"
+ },
+ "sovol-zero": {
+  "file": "sovol-zero.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/sovol/zero/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:41:03.988Z"
+ },
+ "ultimaker-s7": {
+  "file": "ultimaker-s7.jpg",
+  "source": "og-image: https://ultimaker.com/wp-content/uploads/2023/04/S7-hero-module.png",
+  "fetchedAt": "2026-12-28T04:35:44.472Z"
+ },
+ "uniformation-gk3-ultra": {
+  "file": "uniformation-gk3-ultra.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0644/1949/6153/files/1_c9059925-ccf7-47ca-af15-a5d7e33a0e4c.jpg?v=1785814520&width=900",
+  "fetchedAt": "2026-12-28T04:35:44.539Z"
+ },
+ "uniformation-gk3": {
+  "file": "uniformation-gk3.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0644/1949/6153/files/1_e7ecc7f0-73af-48ce-a96b-d9b7781732b9.jpg?v=1785814520&width=900",
+  "fetchedAt": "2026-12-28T04:35:45.006Z"
+ },
+ "raise3d-rmf500": {
+  "file": "raise3d-rmf500.jpg",
+  "source": "og-image: https://s1.raise3d.com/2026/11/FZ106044%E5%A2%9E%E5%8A%A0%E7%81%AF%E7%AE%A1.jpg",
+  "fetchedAt": "2026-12-28T04:35:45.099Z"
+ },
+ "bambu-lab-x1e": {
+  "file": "bambu-lab-x1e.jpg",
+  "source": "brand-page: https://img.matterhackers.com/g/Z3M6Ly9taC1wcm9kdWN0LWltYWdlcy9wcm9kL2VlNjM1ZThiLWU4NzYtNDc2Zi04ZmU5LTk3YTRiMzRiN2JlMg=e365-w1200-h630-c0xffffff-rj-pd",
+  "fetchedAt": "2026-12-28T04:37:06.679Z"
+ },
+ "creality-cr-m4": {
+  "file": "creality-cr-m4.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/creality/cr-m4/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:40:49.447Z"
+ },
+ "creality-ender-3-v3": {
+  "file": "creality-ender-3-v3.jpg",
+  "source": "exact: https://3d.nice-cdn.com/upload/image/product/large/default/creality-ender-3-v3-628137-en.jpg",
+  "fetchedAt": "2026-12-28T04:44:04.314Z"
+ },
+ "bambu-lab-p1p": {
+  "file": "bambu-lab-p1p.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/bambu_lab/p1p/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:40:48.233Z"
+ },
+ "bambu-lab-x1-carbon": {
+  "file": "bambu-lab-x1-carbon.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/bambu_lab/x1/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:42:01.003Z"
+ },
+ "creality-ender-3-v3-plus": {
+  "file": "creality-ender-3-v3-plus.jpg",
+  "source": "official: https://cdn.shopify.com/s/files/1/0893/0603/8637/files/Ender-3_V3_plus_3.png?v=1762200598",
+  "fetchedAt": "2026-12-28T04:46:54.774Z"
+ },
+ "creality-hi": {
+  "file": "creality-hi.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/creality/hi/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:40:54.470Z"
+ },
+ "flsun-super-racer": {
+  "file": "flsun-super-racer.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/flsun/sr/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:40:58.035Z"
+ },
+ "formlabs-form-4": {
+  "file": "formlabs-form-4.jpg",
+  "source": "exact: https://lh3.googleusercontent.com/4EvnqRa2-MqsNQ3EKMI4F7hYD6Pg1CcoQz451reoJ6TP64DFxnwwegnR_e1g3Q5E0yiDGXxviV0JNrN5y7Ew21kJ_I2vDH3YO1jopT0=e365-w1200-h630-p",
+  "fetchedAt": "2026-12-28T04:44:11.078Z"
+ },
+ "formlabs-form-3-plus": {
+  "file": "formlabs-form-3-plus.jpg",
+  "source": "3djake-alt: https://3d.nice-cdn.com/upload/image/product/large/default/66091_d46dfad3.160x160.jpg (uniformation gk3)",
+  "fetchedAt": "2026-12-28T04:46:14.958Z"
+ },
+ "creality-k1-se": {
+  "file": "creality-k1-se.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/creality/k1_se/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:42:07.467Z"
+ },
+ "formlabs-form-4l": {
+  "file": "formlabs-form-4l.jpg",
+  "source": "dist:3dprintingcanada.com: https://cdn.shopify.com/s/files/1/2719/6506/files/Form_4L_basic.jpg?v=1788453024&width=900",
+  "fetchedAt": "2026-12-28T04:37:12.448Z"
+ },
+ "prusa-sl1s-speed": {
+  "file": "prusa-sl1s-speed.jpg",
+  "source": "dist:www.printedsolid.com: https://cdn.shopify.com/s/files/1/0887/0138/products/SL1S.jpg?v=1761775744&width=900",
+  "fetchedAt": "2026-12-28T04:37:12.801Z"
+ },
+ "prusa-xl-5t": {
+  "file": "prusa-xl-5t.jpg",
+  "source": "dist:www.printedsolid.com: https://cdn.shopify.com/s/files/1/0887/0138/files/5422_f6bb7dfd-7009-4d76-b570-4a9b0590c0ef.jpg?v=1711637168&width=900",
+  "fetchedAt": "2026-12-28T04:37:13.800Z"
+ },
+ "voron-switchwire": {
+  "file": "voron-switchwire.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/voron/switchwire/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:41:02.117Z"
+ },
+ "phrozen-arco": {
+  "file": "phrozen-arco.jpg",
+  "source": "simplyprint: https://cdn.simplyprint.io/i/printer_types/phrozen/arco/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T04:41:13.049Z"
+ },
+ "phrozen-sonic-mighty-revo": {
+  "file": "phrozen-sonic-mighty-revo.jpg",
+  "source": "official: https://phrozen3d.com/uploads/Products/products_1400X1600_Printers/Sonic-Mighty-14K-Revo_1400x1600.webp",
+  "fetchedAt": "2026-12-28T04:46:59.097Z"
+ },
+ "phrozen-sonic-mini-8k-s": {
+  "file": "phrozen-sonic-mini-8k-s.jpg",
+  "source": "exact: https://3d.nice-cdn.com/upload/image/product/large/default/phrozen-sonic-mini-8k-s-1-st-625536-en.jpg",
+  "fetchedAt": "2026-12-28T04:44:17.793Z"
+ },
+ "raise3d-e2cf": {
+  "file": "raise3d-e2cf.jpg",
+  "source": "dist:shop.raise3d.com: https://cdn.shopify.com/s/files/1/1069/4816/products/raise3d-e2cf-3d-printer-4304238.jpg?v=1794446539&width=900",
+  "fetchedAt": "2026-12-28T04:37:16.276Z"
+ },
+ "phrozen-sonic-mini-8k": {
+  "file": "phrozen-sonic-mini-8k.jpg",
+  "source": "official: https://phrozen3d.com/uploads/Products/products_1400X1600_Printers/Sonic-mini-8K_1400x1600.webp",
+  "fetchedAt": "2026-12-28T04:46:59.850Z"
+ },
+ "flsun-v400": {
+  "file": "flsun-v400.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/flsun/v400/product_photo_md.png",
+  "fetchedAt": "2026-12-28T04:38:48.422Z"
+ },
+ "comgrow-t500": {
+  "file": "comgrow-t500.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/comgrow/t500/product_photo_md.png",
+  "fetchedAt": "2026-12-28T04:38:48.508Z"
+ },
+ "lulzbot-taz-sidekick-747": {
+  "file": "lulzbot-taz-sidekick-747.jpg",
+  "source": "brand-page: https://lh3.googleusercontent.com/4EvnqRa2-MqsNQ3EKMI4F7hYD6Pg1CcoQz451reoJ6TP64DFxnwwegnR_e1g3Q5E0yiDGXxviV0JNrN5y7Ew21kJ_I2vDH3YO1jopT0=e365-w1200-h630-p",
+  "fetchedAt": "2026-12-28T04:38:53.395Z"
+ },
+ "bambu-a1-combo": {
+  "file": "bambu-a1-combo.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/bambu_lab/a1/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:05:23.265Z"
+ },
+ "bambu-p1s-combo": {
+  "file": "bambu-p1s-combo.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/bambu_lab/p1s/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:05:23.291Z"
+ },
+ "anycubic-kobra-2": {
+  "file": "anycubic-kobra-2.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/anycubic/kobra_2/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:05:23.367Z"
+ },
+ "prusa-core-one": {
+  "file": "prusa-core-one.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/prusa/core_one/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:05:23.384Z"
+ },
+ "flashforge-creator-pro-2": {
+  "file": "flashforge-creator-pro-2.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/flashforge/creator_pro_2/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:05:23.429Z"
+ },
+ "raise3d-pro3": {
+  "file": "raise3d-pro3.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/raise3d/pro3/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:05:23.738Z"
+ },
+ "prusa-mk4": {
+  "file": "prusa-mk4.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/prusa/mk4/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:05:23.826Z"
+ },
+ "ultimaker-sketch-sprint": {
+  "file": "ultimaker-sketch-sprint.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/makerbot/sketch/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:05:24.068Z"
+ },
+ "elegoo-saturn-4-ultra-12k": {
+  "file": "elegoo-saturn-4-ultra-12k.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0684/4792/8423/files/S4U-all3dp-award-logo.jpg?v=1787635183&width=900",
+  "fetchedAt": "2026-12-28T05:05:24.672Z"
+ },
+ "snapmaker-a350t": {
+  "file": "snapmaker-a350t.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0585/1499/7435/files/Artisan-Premium-3-in-1-3D-Printer-_-1064nm-Infrared-Laser-Module_4198f77b-633f-45d9-b365-cdf581b35a89.jpg?v=1775138101&width=900",
+  "fetchedAt": "2026-12-28T05:05:25.201Z"
+ },
+ "anycubic-kobra-3-max-combo": {
+  "file": "anycubic-kobra-3-max-combo.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/anycubic/kobra_3_max/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:48.504Z"
+ },
+ "bambu-lab-a1-mini-combo": {
+  "file": "bambu-lab-a1-mini-combo.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/bambu_lab/a1_mini/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:48.612Z"
+ },
+ "creality-ender-5-max": {
+  "file": "creality-ender-5-max.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/creality/ender_5_max/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:48.682Z"
+ },
+ "creality-sermoon-d3": {
+  "file": "creality-sermoon-d3.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/creality/sermoon_d3/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:49.018Z"
+ },
+ "elegoo-orangestorm-giga": {
+  "file": "elegoo-orangestorm-giga.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/elegoo/orangestorm_giga/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:49.234Z"
+ },
+ "lulzbot-taz-pro-xt": {
+  "file": "lulzbot-taz-pro-xt.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/lulzbot/taz_pro/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:49.666Z"
+ },
+ "anycubic-photon-mono-4-ultra": {
+  "file": "anycubic-photon-mono-4-ultra.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0245/5519/2380/files/PhotonMono4Ultra_2.jpg?v=1764930898&width=900",
+  "fetchedAt": "2026-12-28T05:32:49.942Z"
+ },
+ "markforged-onyx-one": {
+  "file": "markforged-onyx-one.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/markforged/onyx_one/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:50.158Z"
+ },
+ "prusa-core-one-kit": {
+  "file": "prusa-core-one-kit.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/prusa/core_one/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:50.184Z"
+ },
+ "elegoo-mars-4-dlp": {
+  "file": "elegoo-mars-4-dlp.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0684/4792/8423/files/elegoo-mars-4-dlp-3d-printer-1.jpg?v=1787632405&width=900",
+  "fetchedAt": "2026-12-28T05:32:50.302Z"
+ },
+ "prusa-xl-2t": {
+  "file": "prusa-xl-2t.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/prusa/xl/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:50.669Z"
+ },
+ "prusa-mk4s-kit": {
+  "file": "prusa-mk4s-kit.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/prusa/mk4s/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:50.711Z"
+ },
+ "sovol-sv04-idex": {
+  "file": "sovol-sv04-idex.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/sovol/sv04/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:50.905Z"
+ },
+ "ultimaker-s5": {
+  "file": "ultimaker-s5.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/ultimaker/s5/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T05:32:51.268Z"
+ },
+ "creality-cr-30-belt": {
+  "file": "creality-cr-30-belt.jpg",
+  "source": "og-image: https://cdn.shopify.com/s/files/1/0893/0603/8637/files/Spotify__1600X1600px.png?v=1762200436&width=900",
+  "fetchedAt": "2026-12-28T05:32:51.689Z"
+ },
+ "formlabs-fuse-1-plus": {
+  "file": "formlabs-fuse-1-plus.jpg",
+  "source": "dist:3dprintingcanada.com: https://cdn.shopify.com/s/files/1/2719/6506/files/FUSEX1Ecosystem_013_noshadow_STORE.png?v=1792606695&width=900",
+  "fetchedAt": "2026-12-28T05:32:52.793Z"
+ },
+ "creality-halot-mage-pro": {
+  "file": "creality-halot-mage-pro.jpg",
+  "source": "dist:3dprintingcanada.com: https://cdn.shopify.com/s/files/1/2719/6506/files/Official-Creality-Halot-Mage-Pro-UV-Light-Board-PCBA-Module-Creality-39407074.jpg?v=1726527433&width=900",
+  "fetchedAt": "2026-12-28T05:32:52.999Z"
+ },
+ "creality-k1-max-cfs": {
+  "file": "creality-k1-max-cfs.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/creality/k1_max/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T06:01:18.322Z"
+ },
+ "creality-k2-pro-combo": {
+  "file": "creality-k2-pro-combo.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/creality/k2_plus/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T06:01:18.349Z"
+ },
+ "elegoo-neptune-3-pro": {
+  "file": "elegoo-neptune-3-pro.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/elegoo/neptune_3_pro/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T06:01:18.372Z"
+ },
+ "elegoo-centauri": {
+  "file": "elegoo-centauri.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/elegoo/centauri_carbon/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T06:01:18.422Z"
+ },
+ "flashforge-adventurer-4-pro": {
+  "file": "flashforge-adventurer-4-pro.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/flashforge/adventurer_4/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T06:01:18.444Z"
+ },
+ "lulzbot-mini-3": {
+  "file": "lulzbot-mini-3.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/lulzbot/mini_2/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T06:01:18.769Z"
+ },
+ "sovol-sv06-plus": {
+  "file": "sovol-sv06-plus.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/sovol/sv06_plus/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T06:01:20.479Z"
+ },
+ "ultimaker-s3": {
+  "file": "ultimaker-s3.jpg",
+  "source": "direct: https://cdn.simplyprint.io/i/printer_types/ultimaker/s3/product_photo_lg.png",
+  "fetchedAt": "2026-12-28T06:01:20.875Z"
+ },
+ "ratrig-v-core-4-500": {
+  "file": "ratrig-v-core-4-500.jpg",
+  "source": "shopify-suggest: https://cdn.shopify.com/s/files/1/0988/6315/3492/files/Product_Pages_IMGS_v3_WithUpgrades_WM.png?v=1769094559&width=900",
+  "fetchedAt": "2026-12-28T06:01:21.151Z"
+ },
+ "creality-ender-3-s1-pro": {
+  "file": "creality-ender-3-s1-pro.jpg",
+  "source": "dist:www.printedsolid.com: https://cdn.shopify.com/s/files/1/0887/0138/files/RevoCrealityColdside.jpg?v=1717524712&width=900",
+  "fetchedAt": "2026-12-28T06:01:21.845Z"
+ },
+ "phrozen-sonic-mega-8k-v2": {
+  "file": "phrozen-sonic-mega-8k-v2.jpg",
+  "source": "dist:3dprintingcanada.com: https://cdn.shopify.com/s/files/1/2719/6506/files/Phrozen-Sonic-Mega-8K-15_-8K-Mono-LCD-Panel-Phrozen-39333479.webp?v=1726525159&width=900",
+  "fetchedAt": "2026-12-28T06:01:23.617Z"
+ },
+ "voron-2-4-r2-350": {
+  "file": "voron-2-4-r2-350.jpg",
+  "source": "dist:www.phaserfpv.com.au: https://cdn.shopify.com/s/files/1/1477/4314/files/voron-24-r2-functional-parts-set-printed-in-abs-image-1-darkmode-v4-main-629c3d7a39.webp?v=1798424289&width=900",
+  "fetchedAt": "2026-12-28T06:01:24.554Z"
+ }
+}
