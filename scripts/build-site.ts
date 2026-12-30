@@ -26,7 +26,7 @@ const OUT = path.join(ROOT, "site-dist");
 const cfg: SiteConfig = {
   origin: (process.env.SITE_ORIGIN ?? "https://printrix.github.io").replace(/\/$/, ""),
   base: process.env.SITE_BASE ?? "/",
-  verification: process.env.GOOGLE_SITE_VERIFICATION,
+  verification: process.env.GOOGLE_SITE_VERIFICATION ?? "N7VmVLHfwZoTqvNGZ6bnftA8G7-6awojKQahcxHjrnQ",
   bingVerification: process.env.BING_SITE_VERIFICATION,
 };
 const B = cfg.base;
