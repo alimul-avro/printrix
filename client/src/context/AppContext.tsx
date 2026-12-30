@@ -393,7 +393,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       }
     }
     const tabTitle: Record<AppTab, string> = {
-      discover: "PRINTRIX: Compare 3D Printers by Specs, Price and Size",
+      discover: "Compare 3D Printers by Specs, Price and Size | PRINTRIX",
       catalog: "All 3D Printers Ranked by Spec Score and Value | PRINTRIX",
       compare: "Side-by-Side Pros & Cons 3D Printer Compare | PRINTRIX",
       deals: "3D Printer Discounts, Filaments and Upgrades | PRINTRIX",
