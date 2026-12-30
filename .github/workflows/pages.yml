@@ -1,4 +1,7 @@
-name: Test and publish
+name: Test
+
+# The website itself is published from https://github.com/printrix/printrix.github.io
+# This workflow tests the code and keeps the old address forwarding to the new one.
 
 on:
   push:
@@ -27,14 +30,12 @@ jobs:
       - run: npm run build:client
       - run: npm test
       - run: npm run build:site
-        env:
-          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
-          BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
       - run: npm run check:site
+      - run: npm run build:redirects
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
-          path: site-dist
+          path: redirect-dist
           include-hidden-files: true
 
   deploy:
@@ -50,15 +51,3 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-      # Tells Bing, Yandex and other IndexNow search engines which pages changed. Google does not use IndexNow.
-      - name: Notify search engines
-        continue-on-error: true
-        env:
-          SITE: ${{ steps.deployment.outputs.page_url }}
-        run: |
-          curl -fsS "${SITE%/}/indexnow.json" -o indexnow.json
-          for host in api.indexnow.org www.bing.com yandex.com; do
-            echo "$host:"
-            curl -sS -w '\nanswered %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' \
-              --data @indexnow.json "https://$host/indexnow" || true
-          done

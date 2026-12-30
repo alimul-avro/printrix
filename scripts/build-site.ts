@@ -4,8 +4,8 @@
  *
  *   npm run build:site
  *
- * SITE_ORIGIN  default https://alimul-avro.github.io
- * SITE_BASE    default /printrix/
+ * SITE_ORIGIN  default https://printrix.github.io
+ * SITE_BASE    default /
  * GOOGLE_SITE_VERIFICATION / BING_SITE_VERIFICATION  optional codes for the search consoles
  */
 import fs from "node:fs";
@@ -24,8 +24,8 @@ import { CSS, esc, footerHtml, jsonLd, renderPage, type PageInput, type SiteConf
 const ROOT = path.resolve(import.meta.dirname, "..");
 const OUT = path.join(ROOT, "site-dist");
 const cfg: SiteConfig = {
-  origin: (process.env.SITE_ORIGIN ?? "https://alimul-avro.github.io").replace(/\/$/, ""),
-  base: process.env.SITE_BASE ?? "/printrix/",
+  origin: (process.env.SITE_ORIGIN ?? "https://printrix.github.io").replace(/\/$/, ""),
+  base: process.env.SITE_BASE ?? "/",
   verification: process.env.GOOGLE_SITE_VERIFICATION,
   bingVerification: process.env.BING_SITE_VERIFICATION,
 };

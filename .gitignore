@@ -1,6 +1,7 @@
 node_modules/
 client/dist/
 site-dist/
+redirect-dist/
 data/*.db
 data/*.db-shm
 data/*.db-wal

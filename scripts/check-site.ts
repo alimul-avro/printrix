@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const OUT = path.resolve(import.meta.dirname, "../site-dist");
-const BASE = process.env.SITE_BASE ?? "/printrix/";
+const BASE = process.env.SITE_BASE ?? "/";
 const files: string[] = [];
 (function walk(dir: string) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

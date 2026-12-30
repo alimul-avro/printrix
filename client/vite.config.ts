@@ -6,10 +6,10 @@ import path from "node:path";
 const rootDir = path.resolve(import.meta.dirname);
 const projectRoot = path.resolve(rootDir, "..");
 
-// `--mode static` builds the public website: no server, served from a sub-folder on GitHub Pages.
+// `--mode static` builds the public website: no server, served by GitHub Pages.
 export default defineConfig(({ mode }) => ({
   root: rootDir,
-  base: mode === "static" ? process.env.SITE_BASE ?? "/printrix/" : "/",
+  base: mode === "static" ? process.env.SITE_BASE ?? "/" : "/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

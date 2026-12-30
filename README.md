@@ -5,10 +5,10 @@
 <p align="center"><b>Compare 3D printers by specs, price and size.</b></p>
 
 <p align="center">
-  <a href="https://alimul-avro.github.io/printrix/"><b>Open the website</b></a> ·
-  <a href="https://alimul-avro.github.io/printrix/best/">Buying guides</a> ·
-  <a href="https://alimul-avro.github.io/printrix/printers/">All printers</a> ·
-  <a href="https://alimul-avro.github.io/printrix/methodology/">How scores work</a>
+  <a href="https://printrix.github.io/"><b>Open the website</b></a> ·
+  <a href="https://printrix.github.io/best/">Buying guides</a> ·
+  <a href="https://printrix.github.io/printers/">All printers</a> ·
+  <a href="https://printrix.github.io/methodology/">How scores work</a>
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@ You can use it in the browser without an account. You can also run your own copy
 | Value score | Spec score combined with price, reliability and ease of use. |
 | Fit score | How well a printer suits the goal and region you pick. |
 
-The scores come from published specs and editorial ratings. **These printers have not been tested in a lab.** The formulas are in [`shared/scoring.ts`](shared/scoring.ts), and the website [explains each one](https://alimul-avro.github.io/printrix/methodology/).
+The scores come from published specs and editorial ratings. **These printers have not been tested in a lab.** The formulas are in [`shared/scoring.ts`](shared/scoring.ts), and the website [explains each one](https://printrix.github.io/methodology/).
 
 ## Run it on your computer
 
@@ -69,7 +69,9 @@ npm run check:site    # checks every link, title and description
 npm run preview:site  # shows it on your computer
 ```
 
-Every push to `main` runs the tests and publishes the site to GitHub Pages.
+Every push to `main` runs the tests. The [website repository](https://github.com/printrix/printrix.github.io) looks for new code every hour, builds it and publishes it to https://printrix.github.io/. To publish at once, open its [Publish website](https://github.com/printrix/printrix.github.io/actions/workflows/publish.yml) page and choose **Run workflow**.
+
+The old address, `alimul-avro.github.io/printrix`, forwards to the new one.
 
 | Folder | What is in it |
 | --- | --- |

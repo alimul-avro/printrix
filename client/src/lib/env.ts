@@ -1,6 +1,6 @@
 /** True when the app is built as a plain website (GitHub Pages) with no server behind it. */
 export const IS_STATIC = import.meta.env.VITE_STATIC === "1";
-/** Folder the app is served from, always ending in a slash: "/" on the local server, "/printrix/" on GitHub Pages. */
+/** Folder the app is served from, always ending in a slash: "/" unless SITE_BASE says otherwise. */
 export const BASE = import.meta.env.BASE_URL;
 
 export const REPO_URL = "https://github.com/alimul-avro/printrix";

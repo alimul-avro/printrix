@@ -18,6 +18,7 @@
     "test": "tsx server/src/tests/verify.ts",
     "build:site": "npm run seed && vite build --config client/vite.config.ts --mode static && tsx scripts/build-site.ts",
     "check:site": "tsx scripts/check-site.ts",
+    "build:redirects": "tsx scripts/build-redirects.ts",
     "preview:site": "vite preview --config client/vite.config.ts --mode static"
   },
   "dependencies": {
@@ -46,7 +47,7 @@
     "typescript": "^5.8.3",
     "vite": "^6.3.5"
   },
-  "homepage": "https://alimul-avro.github.io/printrix/",
+  "homepage": "https://printrix.github.io/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/alimul-avro/printrix.git"

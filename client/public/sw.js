@@ -1,4 +1,4 @@
-// The folder this file is served from: "/" on the local server, "/printrix/" on GitHub Pages.
+// The folder this file is served from: "/" unless SITE_BASE says otherwise.
 const BASE = new URL(self.registration.scope).pathname;
 const CACHE_NAME = "printrix-v7";
 const SHELL_URLS = [BASE, `${BASE}manifest.json`];
