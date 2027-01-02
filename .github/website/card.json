@@ -1,0 +1,16 @@
+{
+  "description": "Find the right 3D printer. Compare 199 printers by specs, price and size, with prices for 16 regions and buying guides.",
+  "tagline": "Find the right 3D printer in plain words.",
+  "tags": [
+    "React",
+    "TypeScript",
+    "SQLite"
+  ],
+  "logo": "assets/brand/printrix-mark-96.png",
+  "colors": [
+    "#0b63c9",
+    "#0a1c3c"
+  ],
+  "pc": ".github/website/pc.webp",
+  "phone": ".github/website/phone.webp"
+}
