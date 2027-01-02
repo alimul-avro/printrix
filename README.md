@@ -21,6 +21,28 @@ You can use it in the browser without an account. You can also run your own copy
 
 ![Comparing three 3D printers side by side in PRINTRIX](docs/compare.png)
 
+<!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
+## Guided tour
+
+Find the right 3D printer without reading spec sheets for a week. **[Take the interactive tour](https://alimul-avro.github.io/projects/printrix/)**
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/printrix/"><img src="https://alimul-avro.github.io/home/img/tour/printrix-1-s.webp" width="100%" alt="PRINTRIX: Start in plain English" /></a>
+<p><strong>Start in plain English.</strong> The home page explains what the site does and lets you start without an account.<br />
+<strong>Search the way you talk.</strong> Type something like “quiet enclosed multicolor under $600”. Smart Match turns it into filters.<br />
+<strong>Narrow it down.</strong> Choose the printer type, your goal, where it will sit and how comfortable you are with setup.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/printrix/"><img src="https://alimul-avro.github.io/home/img/tour/printrix-2-s.webp" width="100%" alt="PRINTRIX: See who wins each category" /></a>
+<p><strong>See who wins each category.</strong> Compare up to four printers. The top row names the winner for speed, volume, noise, ease and running cost.<br />
+<strong>Read the pros and cons.</strong> Each printer lists its strengths and its deal-breakers side by side.</p>
+</td>
+</tr>
+</table>
+<!-- tour:end -->
+
 ## What you can do
 
 - **Compare up to four printers** side by side and see which one leads in each category.
